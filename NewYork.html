@@ -1,69 +1,101 @@
 <!DOCTYPE html>
-<html lang= "en">
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="An analysis of Americas Biggest City: New York City.">
-    <link rel="icon" href="images/Favicon.jpg">
-    <link rel="stylesheet" href="style.css">
-    <title>Walkability Analysis</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="An analysis of Americas Biggest City: New York City.">
+<link rel="icon" href="images/Favicon.jpg">
+<link rel="stylesheet" href="style.css">
+<title>Walkability Analysis</title>
 </head>
 
+<body style="background-image: url('images/stock.jpg');
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-position: center;">
 <nav class="nav">
     <ul>
         <li><a href="SignUp.html">Sign Up</a></li>
         <li><a href="Info.html">Info</a></li>
         <li><a href="NewYork.html">Walkability Analysis</a></li>
         <audio src="audio/bgm.mp3" autoplay loop="true"></audio>
-</ul>
+    </ul>
 </nav>
 
-<section id="top">
+<main>
+    <section class="City-Container" id="top">
+        <article class="City-card" id="NewYork">
+            <h1 class="Card-Top">New York City</h1>
+            <div class="card-content">
+                <iframe title="Map of New York City" width="550" height="350" src="https://www.openstreetmap.org/export/embed?bbox=-74.53125000000001%2C40.52423878069866%2C-73.60427856445314%2C40.893791536553906&amp;layer=mapnik" style="border: 3px groove var(--blue)"></iframe>
+                <div class="card-copy">
+                    <div class="skyline-img">
+                        <img src="images/file.svg" alt="New York City Skyline">
+                    </div>
+                    <p>New York City is the most populous city in the United States and a global center for business, culture, and finance.</p>
+                    <p>Its walkability is influenced by its dense urban environment, extensive public transportation system, and pedestrian-friendly infrastructure. New York City has a Walk Score of 88.</p>
+                </div>
+            </div>
+        </article>
 
-<body>
-    <div class="City-Container">
-        <div class="City-card" id="NewYork">
-            <h1 class="Card-Top">New York City </h1>
-            <iframe width="550" height="350" src="https://www.openstreetmap.org/export/embed?bbox=-74.53125000000001%2C40.52423878069866%2C-73.60427856445314%2C40.893791536553906&amp;layer=mapnik" style="border: 3px groove var(--blue)"></iframe><br/>
-            <img id="Skyline1" src="images/NYC.jpg" alt="New York City" class="image"><img>
-            <p>New York City is the most populous city in the United States and a global center for business, culture, and finance.</p>
-            <p>Its walkability is influenced by its dense urban environment, extensive public transportation system, and pedestrian-friendly infrastructure. New York City has a Walk Score of 88, indicating that it is</p>
-            
-        </div>
-    </div>
-</body>
-</section>
+           <article class="City-card" id="Boston">
+            <h1 class="Card-Top">Boston</h1>
+            <div class="card-content">
+                <iframe title="Map of Boston" width="550" height="350" src="https://www.openstreetmap.org/export/embed?bbox=-71.191243%2C42.227486%2C-70.986639%2C42.395801&amp;layer=mapnik" style="border: 3px groove var(--blue)"></iframe>
+                <div class="card-copy">
+                    <div class="skyline-img">
+                        <img src="images/file.svg" alt="Boston City Skyline">
+                    </div>
+                    <p>Boston is the capital and most populous city of the Commonwealth of Massachusetts.</p>
+                    <p>Its walkability is influenced by its compact layout, historic neighborhoods, and well-developed public transportation system. Boston has a Walk Score of 83.</p>
+                </div>
+            </div>
+        </article>
+        
+        <article class="City-card" id="Chicago">
+            <h1 class="Card-Top">Chicago</h1>
+            <div class="card-content">
+                <iframe title="Map of Chicago" width="550" height="350" src="https://www.openstreetmap.org/export/embed?bbox=-87.94026%2C41.64454%2C-87.52425%2C42.02373&amp;layer=mapnik" style="border: 3px groove var(--blue)"></iframe>
+                <div class="card-copy">
+                    <div class="skyline-img">
+                        <img src="images/file.svg" alt="Chicago City Skyline">
+                    </div>
+                    <p>Chicago is the most populous city in the U.S. state of Illinois.</p>
+                    <p>Its walkability is influenced by its diverse urban and suburban environments, and well-developed public transportation system. Chicago has a Walk Score of 77.</p>
+                </div>
+            </div>
+        </article>
+    </section>
 
-<ul class="trail-groups">
-    <li><strong>New York City</strong>
-        <ul>
-            <li>Walk Score of 88</li>
-            <li>Dense urban environment</li>
-            <li>Extensive public transportation</li>
-        </ul>
-    </li>
-    <li><strong>Boston</strong>
-        <ul>
-            <li>Walk Score of 83</li>
-            <li>Compact layout</li>
-            <li>Historic neighborhoods</li>
-        </ul>
-    </li>
-    <li><strong>Chicago</strong>
-        <ul>
-            <li>Walk Score of 77</li>
-            <li>The Loop</li>
-            <li>Wide sidewalks</li>
-        </ul>
-    </li>
-</ul>
-
+    <ul class="trail-groups">
+        <li><strong>New York City</strong>
+            <ul>
+                <li>Walk Score of 88</li>
+                <li>Dense urban environment</li>
+                <li>Extensive public transportation</li>
+            </ul>
+        </li>
+        <li><strong>Boston</strong>
+            <ul>
+                <li>Walk Score of 83</li>
+                <li>Compact layout</li>
+                <li>Historic neighborhoods</li>
+            </ul>
+        </li>
+        <li><strong>Chicago</strong>
+            <ul>
+                <li>Walk Score of 77</li>
+                <li>The Loop</li>
+                <li>Wide sidewalks</li>
+            </ul>
+        </li>
+    </ul>
+</main>
 
 <footer id="footer">
-<p class="footer-text" id="footer-text">Copyright 2026 &copy;</p>
-
-
+    <p class="footer-text" id="footer-text">Copyright 2026 &copy;</p>
 </footer>
-
-
+</body>
+</html>
