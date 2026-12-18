@@ -1,7 +1,7 @@
 :root {
     --blue: rgb(7,7,185);
     --lightblue: rgb(122, 202, 255);
-    --green: rgb(0, 85, 100);
+    --green: rgb(67, 148, 185);
     --bc: rgb(0,0,0);
 }
 
@@ -110,7 +110,8 @@ p {
     background: rgb(65, 157, 211);
     border-radius: 1%;
     border:rgb(10, 56, 207) solid 2px;
-    margin: 5.5px;
+    margin: 3.5px;
+    padding: 15px;
 }
 
 .card-row{
@@ -192,13 +193,16 @@ form label{
 }
 
 form{
-    input:checked + label{
-        font-weight: 700;
-    }
     p:focus-within{
         background-color: var(--lightblue);
     }
 }
+
+image{
+    border: 3px groove rgb(7,7,185);
+    border-radius: 1rem;
+}
+
 
 .button{
     color: rgb(0, 0, 0);
@@ -213,7 +217,7 @@ form{
 }
 
 button:focus, a:focus, textarea:focus, select:focus {
-    outline: 3px groove rgb(0, 128, 90);
+    outline: 3px groove rgb(77, 26, 172);
     outline-offset: 2px;
 }
 
@@ -293,7 +297,7 @@ header{
     }
 }
 
-/*links: link, visited, hover, active*/
+
 a{
     transition: color .3s ease, background-color .3s ease;
 }
@@ -327,16 +331,16 @@ a:hover{
     border: rgb(21,74,173) solid 1px;
     background-color:rgb(56, 163, 224);
 }
-
 img{
     max-width: 100%;
 }
 
-.image{
-    max-width: 100%;
-    outline-color: rgb(2, 87, 143);
-    border-color: rgb(7, 56, 88);
+img, #image {
+    border: 3px groove rgb(7,7,185);
+    border-radius: 1rem;
 }
+
+
 
 .City-Container {
     gap: 20px;
@@ -437,7 +441,7 @@ table{
     }
 }
 
-/*footprints walk by themselves*/
+
 .feet{
     display: inline-block;
     animation: walk 1.5s ease-in-out infinite;
@@ -483,7 +487,7 @@ table{
     }
 }
 
-/*small screens: keep this last*/
+
 @media (max-width: 40rem) {
     .intro .hero, .about .hero{
         float: none;
